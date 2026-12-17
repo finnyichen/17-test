@@ -1,0 +1,144 @@
+{
+  "window": {
+    "start": "2026-11-19",
+    "end": "2026-12-16",
+    "days": 28
+  },
+  "daily": [
+    {
+      "date": "2026-11-19",
+      "loads": 0
+    },
+    {
+      "date": "2026-11-20",
+      "loads": 0
+    },
+    {
+      "date": "2026-11-21",
+      "loads": 0
+    },
+    {
+      "date": "2026-11-22",
+      "loads": 0
+    },
+    {
+      "date": "2026-11-23",
+      "loads": 0
+    },
+    {
+      "date": "2026-11-24",
+      "loads": 0
+    },
+    {
+      "date": "2026-11-25",
+      "loads": 0
+    },
+    {
+      "date": "2026-11-26",
+      "loads": 0
+    },
+    {
+      "date": "2026-11-27",
+      "loads": 0
+    },
+    {
+      "date": "2026-11-28",
+      "loads": 0
+    },
+    {
+      "date": "2026-11-29",
+      "loads": 0
+    },
+    {
+      "date": "2026-11-30",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-01",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-02",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-03",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-04",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-05",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-06",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-07",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-08",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-09",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-10",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-11",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-12",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-13",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-14",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-15",
+      "loads": 0
+    },
+    {
+      "date": "2026-12-16",
+      "loads": 0
+    }
+  ],
+  "total_loads": 0,
+  "top_articles": [],
+  "trending_articles": [],
+  "sections": [],
+  "countries": [],
+  "devices": [
+    {
+      "name": "Desktop",
+      "last_day": 0,
+      "last_7d": 0,
+      "previous_7d": 0,
+      "last_28d": 0,
+      "previous_28d": 0
+    },
+    {
+      "name": "Mobile",
+      "last_day": 0,
+      "last_7d": 0,
+      "previous_7d": 0,
+      "last_28d": 0,
+      "previous_28d": 0
+    }
+  ]
+}
