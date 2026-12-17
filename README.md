@@ -205,3 +205,9 @@ Set `comments: false` to hide the comment section for an individual article.
 ### Credit
 - Added a small `~Blog powered by PK~` credit at the end of each article.
 - Set `data-hide-credit="true"` in your embed configuration to hide the credit.
+
+## Analytics
+
+<!-- ANALYTICS:START timezone=Asia/Taipei -->
+_Statistics will appear here after the next update (about 9:00 and 21:00 in Asia/Taipei)._
+<!-- ANALYTICS:END -->
