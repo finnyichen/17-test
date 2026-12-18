@@ -209,7 +209,7 @@ Set `comments: false` to hide the comment section for an individual article.
 ## Analytics
 
 <!-- ANALYTICS:START timezone=Asia/Taipei -->
-<div align="right"><sub>Data through 2026-12-17 21:00 Asia/Taipei</sub></div>
+<div align="right"><sub>Data through 2026-12-18 09:00 Asia/Taipei</sub></div>
 
 ### Site loads · last 28 days
 
@@ -275,7 +275,7 @@ avg 0.0/day · peak 0 on 11/20
 
 </details>
 
-### Sections · today so far (12/17)
+### Sections · yesterday (12/17)
 
 ```text
 (no section views)
