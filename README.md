@@ -209,7 +209,7 @@ Set `comments: false` to hide the comment section for an individual article.
 ## Analytics
 
 <!-- ANALYTICS:START timezone=Asia/Taipei -->
-<div align="right"><sub>Data through 2026-12-18 09:00 Asia/Taipei</sub></div>
+<div align="right"><sub>Data through 2026-12-18 21:00 Asia/Taipei</sub></div>
 
 ### Site loads · last 28 days
 
@@ -221,7 +221,7 @@ Set `comments: false` to hide the comment section for an individual article.
    4 ┤                            
      ┤                            
    0 ┴────────────────────────────
-      11/20                  12/17
+      11/21                  12/18
 
       0  -        Today so far
       0  -        Yesterday
@@ -229,7 +229,7 @@ Set `comments: false` to hide the comment section for an individual article.
       0  -        Last 28 days
       0           All time
 
-avg 0.0/day · peak 0 on 11/20
+avg 0.0/day · peak 0 on 11/21
 ```
 
 <details>
@@ -245,10 +245,10 @@ avg 0.0/day · peak 0 on 11/20
 <summary>Weekly loads (last 4 weeks)</summary>
 
 ```text
-11/20-11/26 ░░░░░░░░░░     0  -
-11/27-12/03 ░░░░░░░░░░     0  -
-12/04-12/10 ░░░░░░░░░░     0  -
-12/11-12/17 ░░░░░░░░░░     0  -
+11/21-11/27 ░░░░░░░░░░     0  -
+11/28-12/04 ░░░░░░░░░░     0  -
+12/05-12/11 ░░░░░░░░░░     0  -
+12/12-12/18 ░░░░░░░░░░     0  -
 ```
 
 </details>
@@ -257,7 +257,6 @@ avg 0.0/day · peak 0 on 11/20
 <summary>Daily loads (last 14 days)</summary>
 
 ```text
-12/04 Fr ░░░░░░░░░░░░░░     0
 12/05 Sa ░░░░░░░░░░░░░░     0
 12/06 Su ░░░░░░░░░░░░░░     0
 12/07 Mo ░░░░░░░░░░░░░░     0
@@ -271,11 +270,12 @@ avg 0.0/day · peak 0 on 11/20
 12/15 Tu ░░░░░░░░░░░░░░     0
 12/16 We ░░░░░░░░░░░░░░     0
 12/17 Th ░░░░░░░░░░░░░░     0
+12/18 Fr ░░░░░░░░░░░░░░     0
 ```
 
 </details>
 
-### Sections · yesterday (12/17)
+### Sections · today so far (12/18)
 
 ```text
 (no section views)
