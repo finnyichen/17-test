@@ -1,14 +1,10 @@
 {
   "window": {
-    "start": "2026-11-21",
-    "end": "2026-12-18",
+    "start": "2026-11-22",
+    "end": "2026-12-19",
     "days": 28
   },
   "daily": [
-    {
-      "date": "2026-11-21",
-      "loads": 0
-    },
     {
       "date": "2026-11-22",
       "loads": 0
@@ -116,20 +112,41 @@
     {
       "date": "2026-12-18",
       "loads": 0
+    },
+    {
+      "date": "2026-12-19",
+      "loads": 2
     }
   ],
-  "total_loads": 0,
-  "top_articles": [],
+  "total_loads": 2,
+  "top_articles": [
+    {
+      "slug": "my-first-post",
+      "title": "My First Blog Post",
+      "last_day": 1,
+      "last_7d": 1,
+      "last_28d": 1,
+      "previous_28d": 0
+    }
+  ],
   "trending_articles": [],
   "sections": [],
-  "countries": [],
+  "countries": [
+    {
+      "name": "Taiwan",
+      "last_day": 2,
+      "last_7d": 2,
+      "last_28d": 2,
+      "previous_28d": 0
+    }
+  ],
   "devices": [
     {
       "name": "Desktop",
-      "last_day": 0,
-      "last_7d": 0,
+      "last_day": 2,
+      "last_7d": 2,
       "previous_7d": 0,
-      "last_28d": 0,
+      "last_28d": 2,
       "previous_28d": 0
     },
     {

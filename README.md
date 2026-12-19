@@ -3,8 +3,8 @@
 ## Analytics
 
 <!-- ANALYTICS:START timezone=Asia/Taipei -->
-<div align="right"><sub>Data through 2026-12-19 16:00 Asia/Taipei</sub></div>
-<div align="right"><sub>Service ends on 2027-01-02 15:34 Asia/Taipei. <a href="https://pk-blog-api.codemefinn.workers.dev/billing/subscribe?r=eyJ0IjoicmVzdWIiLCJzaXRlIjoic2l0ZV9vMlQ3aHBuX1dIaGoiLCJleHAiOjE4NjA3MzkyNDR9.DuDU8cDdBJ4QcNI4OhwDuckvE0S_C3oig_si_sb4A5U">Subscribe here</a></sub></div>
+<div align="right"><sub>Data through 2026-12-19 16:06 Asia/Taipei</sub></div>
+<div align="right"><sub>Service ends on 2027-01-02 15:34 Asia/Taipei. <a href="https://pk-blog-api.codemefinn.workers.dev/billing/subscribe?r=eyJ0IjoicmVzdWIiLCJzaXRlIjoic2l0ZV9vMlQ3aHBuX1dIaGoiLCJleHAiOjE4NjA3Mzk1OTd9.NVgOfH3Ag3VCkiVmbsmb1zfncL000ARqHagszBpQ9F8">Subscribe here</a></sub></div>
 
 ### Site loads · last 28 days
 
@@ -14,24 +14,33 @@
    8 ┤                            
      ┤                            
    4 ┤                            
-     ┤                            
+     ┤                           █
    0 ┴────────────────────────────
-      11/21                  12/18
+      11/22                  12/19
 
       2  -        Today so far
       0  -        Yesterday
-      0  -        Last 7 days
-      0  -        Last 28 days
-      0           All time
+      2  new      Last 7 days
+      2  new      Last 28 days
+      2           All time
 
-avg 0.0/day · peak 0 on 11/21
+avg 0.1/day · peak 2 on 12/19
 ```
 
 <details>
 <summary>Heatmap · last 12 months (newest on the left)</summary>
 
 ```text
-(no data)
+   Dec
+Mo
+Tu
+We
+Th
+Fr
+Sa █
+Su
+
+Less · ░ ▒ ▓ █ More
 ```
 
 </details>
@@ -40,10 +49,10 @@ avg 0.0/day · peak 0 on 11/21
 <summary>Weekly loads (last 4 weeks)</summary>
 
 ```text
-11/21-11/27 ░░░░░░░░░░     0  -
-11/28-12/04 ░░░░░░░░░░     0  -
-12/05-12/11 ░░░░░░░░░░     0  -
-12/12-12/18 ░░░░░░░░░░     0  -
+11/22-11/28 ░░░░░░░░░░     0  -
+11/29-12/05 ░░░░░░░░░░     0  -
+12/06-12/12 ░░░░░░░░░░     0  -
+12/13-12/19 ██████████     2  new
 ```
 
 </details>
@@ -52,7 +61,6 @@ avg 0.0/day · peak 0 on 11/21
 <summary>Daily loads (last 14 days)</summary>
 
 ```text
-12/05 Sa ░░░░░░░░░░░░░░     0
 12/06 Su ░░░░░░░░░░░░░░     0
 12/07 Mo ░░░░░░░░░░░░░░     0
 12/08 Tu ░░░░░░░░░░░░░░     0
@@ -66,11 +74,38 @@ avg 0.0/day · peak 0 on 11/21
 12/16 We ░░░░░░░░░░░░░░     0
 12/17 Th ░░░░░░░░░░░░░░     0
 12/18 Fr ░░░░░░░░░░░░░░     0
+12/19 Sa ██████████████     2
 ```
 
 </details>
 
-### Sections · yesterday (12/18)
+### Top articles · today so far (12/19)
+
+```text
+████████     1 -        My First Blog Post
+```
+
+<details>
+<summary>Top articles · last 7 days</summary>
+
+```text
+████████     1 new      My First Blog Post
+```
+
+</details>
+
+<details>
+<summary>Top articles · last 28 days</summary>
+
+```text
+1 of 1 articles viewed
+
+████████     1 new      My First Blog Post
+```
+
+</details>
+
+### Sections · today so far (12/19)
 
 ```text
 (no section views)
@@ -90,6 +125,73 @@ avg 0.0/day · peak 0 on 11/21
 
 ```text
 (no section views)
+```
+
+</details>
+
+### By country · today so far (12/19)
+
+```text
+████████     2 -        Taiwan
+```
+
+<details>
+<summary><b>World map · last 28 days</b></summary>
+
+<img src="analytics/globe.svg" width="300" alt="Visitors by country">
+
+</details>
+
+<details>
+<summary>Countries · last 7 days</summary>
+
+```text
+████████     2 new      Taiwan
+```
+
+</details>
+
+<details>
+<summary>Countries · last 28 days</summary>
+
+```text
+████████     2 new      Taiwan
+```
+
+</details>
+
+<details>
+<summary>Continents · last 28 days</summary>
+
+```text
+████████     2 new      Asia
+```
+
+</details>
+
+### Devices · today so far (12/19)
+
+```text
+████████     2 -        100.0% Desktop
+░░░░░░░░     0 -          0.0% Mobile
+```
+
+<details>
+<summary>Devices · last 7 days</summary>
+
+```text
+████████     2 new      100.0% Desktop
+░░░░░░░░     0 -          0.0% Mobile
+```
+
+</details>
+
+<details>
+<summary>Devices · last 28 days</summary>
+
+```text
+████████     2 new      100.0% Desktop
+░░░░░░░░     0 -          0.0% Mobile
 ```
 
 </details>
