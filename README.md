@@ -3,8 +3,8 @@
 ## Analytics
 
 <!-- ANALYTICS:START timezone=Asia/Taipei -->
-<div align="right"><sub>Data through 2026-12-19 18:39 Asia/Taipei</sub></div>
-<div align="right"><sub>Service ends on 2027-01-02 15:34 Asia/Taipei. <a href="https://pk-blog-api.codemefinn.workers.dev/billing/subscribe?r=eyJ0IjoicmVzdWIiLCJzaXRlIjoic2l0ZV9vMlQ3aHBuX1dIaGoiLCJleHAiOjE4NjA3NDg3NDd9.PrES1P-G5HCIwAYGht53wrDr-tdfmBw3fjs_maFMBj0">Subscribe here</a></sub></div>
+<div align="right"><sub>Data through 2026-12-19 21:00 Asia/Taipei</sub></div>
+<div align="right"><sub>Service ends on 2027-01-02 15:34 Asia/Taipei. <a href="https://pk-blog-api.codemefinn.workers.dev/billing/subscribe?r=eyJ0IjoicmVzdWIiLCJzaXRlIjoic2l0ZV9vMlQ3aHBuX1dIaGoiLCJleHAiOjE4NjA3NTcyNTB9.6FIT5VrMid7PmWH8I6AT1DTVtese-mvD1WmUu9dKpNc">Subscribe here</a></sub></div>
 
 ### Site loads · last 28 days
 
